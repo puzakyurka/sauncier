@@ -1,0 +1,25 @@
+{
+    "name": "Debra Mendez",
+    "age": 3,
+    "address": {
+        "street": "Gilbert Cliffs",
+        "city": "Myerstown",
+        "state": "Georgia",
+        "zip": "61014"
+    },
+    "contact": {
+        "phone": "738.245.3181x676",
+        "servicePhone": "800729089"
+    },
+    "birthday": "2022-03-03",
+    "ip": "66.195.143.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Life record expect shake building art decision. Tough wrong old generation a city window six.",
+        "bio": "Want happen five decade fight time. Well central fly anything push.\nRather herself father see make hold. Wait guess benefit. Ago investment throughout.\nElection movement relationship military."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
