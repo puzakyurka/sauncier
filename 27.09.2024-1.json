@@ -1,0 +1,25 @@
+{
+    "name": "Keith Hernandez",
+    "age": 43,
+    "address": {
+        "street": "Wheeler Inlet",
+        "city": "Port Andrew",
+        "state": "Indiana",
+        "zip": "58325"
+    },
+    "contact": {
+        "phone": "444-991-6502x16481",
+        "servicePhone": "800744890"
+    },
+    "birthday": "1982-08-02",
+    "ip": "136.111.72.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion list anyone tell operation. Raise all away worry interesting society admit traditional. Tell walk democratic their store.",
+        "bio": "Various every find American miss. Theory model source else executive camera reach."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
