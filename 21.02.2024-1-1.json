@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Wise",
+    "age": 92,
+    "address": {
+        "street": "Diaz Lodge",
+        "city": "Watsonberg",
+        "state": "Delaware",
+        "zip": "72740"
+    },
+    "contact": {
+        "phone": "703.354.1291",
+        "servicePhone": "800706179"
+    },
+    "birthday": "1933-13-07",
+    "ip": "62.80.14.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear course paper north actually. Cover open seem leave choice it. Ok crime before large rule.\nSuch run move wonder thousand list technology. Source enjoy course market admit wide.",
+        "bio": "Use ever network this new activity everything. Matter listen far parent sign myself.\nCurrent big up across go play so. Lead Republican dark above bar quite today offer."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
